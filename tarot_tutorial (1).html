@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>塔羅新手教學簡報</title>
+<style>
+  body{margin:0;background:#0a1a3a;color:#f5f0e1;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+  .deck{position:relative;width:100vw;height:100vh}
+  .slide{
+    position:absolute;top:0;left:100%;width:100%;height:100%;
+    padding:2rem;box-sizing:border-box;
+    transition:transform .5s ease,opacity .5s ease;
+    opacity:0;transform:translateX(0);
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+  }
+  .slide.active{left:0;opacity:1;transform:translateX(0)}
+  .slide.prev{left:-100%;opacity:0;transform:translateX(-100%)}
+  h1{font-size:3rem;margin:0 0 1rem}
+  h2{font-size:2rem;margin:0.5rem 0}
+  .card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid #c5b358;
+    border-radius:8px;
+    padding:1rem;
+    margin:0.5rem 0;
+    max-width:800px;
+    line-height:1.5;
+  }
+  .nav{
+    position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);
+    display:flex;gap:2rem;align-items:center;
+  }
+  .nav button{
+    background:#c5b358;color:#0a1a3a;border:none;padding:0.5rem 1rem;
+    border-radius:4px;font-weight:bold;cursor:pointer;
+  }
+  .page{font-size:1rem;color:#c5b358}
+  @media (max-width:600px){
+    h1{font-size:2.2rem}
+    h2{font-size:1.5rem}
+    .card{font-size:0.9rem}
+  }
+</style>
+</head>
+<body>
+<div class="deck">
+  <!-- 1. 封面 -->
+  <section class="slide active" data-index="0">
+    <h1>塔羅入門教學</h1>
+    <h2>從零開始的七步簡報</h2>
+    <div class="card">適合完全沒學過塔羅的朋友，快速掌握牌組結構、元素與解牌流程。</div>
+  </section>
+
+  <!-- 2. 牌組架構 -->
+  <section class="slide" data-index="1">
+    <h2>牌組架構概覽</h2>
+    <div class="card"><strong>大阿爾克那 (0‑21)</strong><br>象徵人生大課題與「為什麼」的深層意義。</div>
+    <div class="card"><strong>小阿爾克那 (2‑10)</strong><br>四組牌（權杖、聖盃、寶劍、星幣）各自從 2 到 10，代表日常生活的具體情境與成長階段。2＝種子、3＝萌芽、…、10＝成熟收穫。每張牌同時對應其元素，幫助解讀「什麼」在發生以及「如何」進展。</div>
+    <div class="card"><strong>宮廷牌 (Who)</strong><br>侍從、騎士、皇后、國王，描繪人物角色或內在心理。</div>
+    <div class="card"><strong>Ace 牌 (Where)</strong><br>每組的 1，代表「起點」與「可能性」的場域。</div>
+  </section>
+
+  <!-- 3. 四元素 -->
+  <section class="slide" data-index="2">
+    <h2>四元素與牌組對應</h2>
+    <div class="card">
+      <strong>權杖 ＝ 火</strong> – 行動、熱情、創意<br>
+      <strong>聖盃 ＝ 水</strong> – 情感、直覺、人際<br>
+      <strong>寶劍 ＝ 風</strong> – 思考、決策、衝突<br>
+      <strong>星幣 ＝ 土</strong> – 物質、財務、實踐
+    </div>
+    <div class="card">小阿爾克那的每張數字牌都承襲其所屬元素的特質，從 2 到 10 描繪出一段成長故事。</div>
+  </section>
+
+  <!-- 4. 數字與宮廷 -->
+  <section class="slide" data-index="3">
+    <h2>數字演進 &amp; 宮廷位階</h2>
+    <div class="card"><strong>0 愚人</strong> – 起點、空白、風的自由<br>
+      <strong>1 魔術師</strong> – 意念具象化、四元素合一</div>
+    <div class="card"><strong>宮廷位階</strong>：侍從 → 騎士 → 皇后 → 國王<br>愚人可視為「侍從的前身」；魔術師則像「騎士」的意念版。</div>
+    <div class="card"><strong>牌意光譜</strong>：每張牌都有正向（有利）與負向（不利）兩端，解讀時先定位於哪一側。</div>
+  </section>
+
+  <!-- 5. 大牌原型 -->
+  <section class="slide" data-index="4">
+    <h2>大阿爾克那核心原型</h2>
+    <div class="card"><strong>0 愚人</strong><br>正位：冒險、創新<br>逆位：魯莽、缺乏計畫（不是單純「壞事」）<br>關鍵：空白牌、風元素、光譜</div>
+    <div class="card"><strong>1 魔術師</strong><br>正位：計畫完整、資源整合<br>逆位：能量錯位、欺騙或缺乏自信（同樣非絕對負面）<br>關鍵：水星、煉金術、光譜</div>
+  </section>
+
+  <!-- 6. 逆位迷思破解 -->
+  <section class="slide" data-index="5">
+    <h2>逆位不是「壞」</h2>
+    <div class="card">逆位代表「能量流向」不同：<br>• 過度 → 需要收斂<br>• 不足 → 需要增強<br>判斷元素流向後，使用「牌意光譜」找出最貼切的負面描述，再用「矛盾意向」轉化為建議。</div>
+    <div class="card">例：<br>愚人逆位＝過度保守 → 建議「敢於嘗試」<br>魔術師逆位＝資源錯位 → 建議「重新檢視工具」</div>
+  </section>
+
+  <!-- 7. 新手解牌步驟 -->
+  <section class="slide" data-index="6">
+    <h2>R.I.T.E. 解牌流程</h2>
+    <div class="card"><strong>R – Review</strong>：快速掃描牌陣，確認元素與正逆位。</div>
+    <div class="card"><strong>I – Identify</strong>：定位光譜兩極（有利／不利），標記關鍵詞。</div>
+    <div class="card"><strong>T – Transform</strong>：運用「矛盾意向」或「接受‑調整」把不利訊號轉為可行建議。</div>
+    <div class="card"><strong>E – Explain</strong>：以白話串連牌意，說明從現在到目標的路徑，指出阻礙與突破點。</div>
+  </section>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <button id="prevBtn">← 上一頁</button>
+    <span class="page" id="pageInfo">1 / 7</span>
+    <button id="nextBtn">下一頁 →</button>
+  </div>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+let cur = 0;
+const total = slides.length;
+const pageInfo = document.getElementById('pageInfo');
+
+function show(idx){
+  slides.forEach((s,i)=>{s.classList.remove('active','prev');if(i===idx)s.classList.add('active');else if(i===idx-1)s.classList.add('prev');});
+  pageInfo.textContent = `${idx+1} / ${total}`;
+}
+document.getElementById('prevBtn').onclick = ()=>{if(cur>0){cur--;show(cur);}};
+document.getElementById('nextBtn').onclick = ()=>{if(cur<total-1){cur++;show(cur);}};
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){if(cur>0){cur--;show(cur);}}
+  if(e.key==='ArrowRight'){if(cur<total-1){cur++;show(cur);}}
+});
+</script>
+</body>
+</html>
